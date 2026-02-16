@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LunGPT - Destroyer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1 class="neon-text">DDoS web lawan yuk</h1>
+        
+        <div class="input-group">
+            <input type="text" id="targetUrl" placeholder="https://target.vercel.app atau .netlify.app">
+            <div class="row">
+                <input type="number" id="duration" value="60" placeholder="Detik">
+                <input type="number" id="rps" value="600" placeholder="Serangan/Detik">
+            </div>
+            <button id="startBtn">MULAI</button>
+        </div>
+
+        <div class="info-box">
+            <p>Check situs lawan ketika waktu sudah habis!</p>
+            <p class="warning">⚠️Kami tidak menanggung Kalau IP mu diblokir!⚠️</p>
+            <hr>
+            <div id="stats">
+                <p>Status serangan: <span id="statusText">Idle</span></p>
+                <p>Serangan sudah: <span id="attackCount">0</span></p>
+                <p>Serangan yang dijalankan sudah: <span id="timerCount">0</span> Detik</p>
+                <p>Target Web Vercel/Netlify: <span id="currentTarget">-</span></p>
+            </div>
+        </div>
+    </div>
+
+    <div id="overlay" class="overlay">
+        <div class="modal">
+            <p>Check Situs Vercel/Netlify lawan Lo!</p>
+            <button id="okBtn">OK</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

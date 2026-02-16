@@ -1,0 +1,84 @@
+body {
+    background-color: #4a0000; /* Merah Tua */
+    color: white;
+    font-family: 'Courier New', Courier, monospace;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.container {
+    background-color: #000;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 20px #ff0000;
+    width: 400px;
+    text-align: center;
+}
+
+.neon-text {
+    color: #ff0000;
+    text-shadow: 0 0 10px #ff0000, 0 0 20px #ff0000;
+    margin-bottom: 20px;
+}
+
+input {
+    width: 90%;
+    padding: 10px;
+    margin: 10px 0;
+    background: #1a0000;
+    border: 1px solid #ff0000;
+    color: white;
+    border-radius: 5px;
+}
+
+.row {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
+
+.row input {
+    width: 42%;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: #8b0000; /* Merah Tua */
+    color: white;
+    border: 2px solid #ff0000; /* Neon Outline */
+    border-radius: 5px; /* UI Corner 5 */
+    cursor: pointer;
+    font-weight: bold;
+    box-shadow: 0 0 5px #ff0000;
+    transition: 0.3s;
+}
+
+button:hover {
+    box-shadow: 0 0 15px #ff0000;
+    background-color: #ff0000;
+}
+
+.warning {
+    color: yellow;
+    font-size: 0.8em;
+}
+
+.overlay {
+    display: none;
+    position: fixed;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: rgba(0,0,0,0.8);
+    justify-content: center;
+    align-items: center;
+}
+
+.modal {
+    background: #222;
+    padding: 20px;
+    border: 2px solid #ff0000;
+    text-align: center;
+}
